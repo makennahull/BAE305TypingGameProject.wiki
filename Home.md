@@ -6,8 +6,48 @@ Date: April __, 2025
 # Summary 
 Our BAE305 project 
 
-# Design Description
-## Materials:
+# Project Design
+
+## Physical Design
+
+The physical design of this project includes an angled track, two cars, and strings connecting the cars to the motors in the circuit. The following materials were used in the construction of the physical design: 
+
+**Materials**
+
+* One 24in x 18in x 18in collapsed cardboard box
+* Pine green Valspar interior paint
+* Hot glue gun 
+* Three sticks of hot glue 
+* Box cutter
+* Approximately 10ft of clear fishing line
+* Two Hot Wheels cars (Approximately 3in length and 1in width, but can vary by a couple of inches)
+
+**Design Description**
+
+1. To begin the physical construction of our project, we cut the cardboard pieces that we used to build the track. We cut eleven pieces of cardboard outlined below: 
+
+* The first piece was used as the base of the track. This piece is a rectangle that is approximately 1ft wide and 2.5ft long. 
+
+* Next, we cut three equally sized pieces. These pieces were used as the walls of the lanes on the track. One was placed on the left edge of the track, one in the middle, and one on the right edge. These were about 2.5ft long and 3in tall. 
+
+* Next, we added two trapezoidal pieces of cardboard to incorporate a slightly upwards slant into the track. These pieces were about 4in long and the tallest height was 3 in. The slant between the two heights was at about a 15 degree angle to add a 15 degree slant to our design. 
+
+* Next, we added four pieces of cardboard to make a box at the end of our track (the side that was slanted upwards), so the two motors from the circuit could be placed at the same level as the track. 
+
+* Finally, the last piece of cardboard acted as a stabilizer for the track. We glued the track to it to account for cardboard deformation from the paint. This piece is about 1.2ft wide and 2.7ft long, so it is slightly bigger than the base of the track. 
+
+![image](https://github.com/user-attachments/assets/82993d22-85fb-4f27-b399-600b6727c3ce)
+
+_Figure 1: Back View of the Track (circuit end)_
+
+(will add more pictures of track with exact measurements next week) 
+
+ 
+ 
+
+## Circuit Design
+
+**Materials**
 
 For this project, the required electrical materials can be found in the Sparkfun inventor's kit The electrical components needed for this project are: 
 
@@ -23,13 +63,13 @@ For this project, the required electrical materials can be found in the Sparkfun
 * Approximately __ Wires
 * Two computers able to run Arduino IDE
 
-
-# Design 
-**Physical Design** 
-
-**Circuit Design**
-
 **Code**
-# Procedure
+
+# Design Discussion
+
+# Testing 
+
 
 # Test Results
+
+# Test Results Discussion
