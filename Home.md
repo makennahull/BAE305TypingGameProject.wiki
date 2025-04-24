@@ -36,6 +36,10 @@ The physical design of this project includes an angled track, two cars, and stri
 
 * Finally, the last piece of cardboard acted as a stabilizer for the track. We glued the track to it to account for cardboard deformation from the paint. This piece is about 1.2ft wide and 2.7ft long, so it is slightly bigger than the base of the track. 
 
+2. The next step was to paint each of these cardboard segments. We painted one side of each segment and let it dry, then we painted the other side and let that dry. We left the last cardboard piece and the two trapezoidal pieces unpainted. 
+
+3. After every piece of cardboard was cut and painted, we glued the pieces together together to assemble. After plugging the hot glue gun in for about two minutes, it was warm enough to add glue to our pieces. First, we glued the three walls of the lanes of the track to the base of the track. Next, we glued the trapezoidal pieces to each side of the back, bottom of the track to incorporate the slant. Next, we glued together the four small pieces that made the box to support the motors and attached that to the back of the track. Finally, we glued the track to the last piece of cardboard to stabilize it. 
+
 ![image](https://github.com/user-attachments/assets/82993d22-85fb-4f27-b399-600b6727c3ce)
 
 _Figure 1: Back View of the Track (circuit end)_
