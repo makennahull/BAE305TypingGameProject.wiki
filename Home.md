@@ -40,11 +40,30 @@ The physical design of this project includes an angled track, two cars, and stri
 
 3. After every piece of cardboard was cut and painted, we glued the pieces together together to assemble. After plugging the hot glue gun in for about two minutes, it was warm enough to add glue to our pieces. First, we glued the three walls of the lanes of the track to the base of the track. Next, we glued the trapezoidal pieces to each side of the back, bottom of the track to incorporate the slant. Next, we glued together the four small pieces that made the box to support the motors and attached that to the back of the track. Finally, we glued the track to the last piece of cardboard to stabilize it. 
 
+4. talk about cars (haven't finished but dont wan tto forget) 
+
 ![image](https://github.com/user-attachments/assets/82993d22-85fb-4f27-b399-600b6727c3ce)
 
 _Figure 1: Back View of the Track (circuit end)_
 
 (will add more pictures of track with exact measurements next week) 
+
+![image](https://github.com/user-attachments/assets/5f2be81d-7264-443c-9511-728770d4a0e5)
+
+_Figure 2: Side view of the track_
+
+## Physical Design Discussion
+
+Throughout the process of constructing the physical design for our project, many design decisions were made. Below, there is a step by step discussion of the decision making process when designing each part of the physical design, 
+
+1. First, we needed to decide what material to use to build the track. Cardboard was chosen because it is sturdy and easy to cut into various shapes. 
+
+2. Next, we decided to make our track have two lanes because we wanted one car to represent the speed of the person playing the typing game, and we wanted one other car to be set at a constant speed to be the "competitor" for the player. 
+
+3. Next, we decided to paint our track green to replicate Keeneland green; we thought Keeneland would be a good theme for our game since it involves racing and is well known in Lexington. 
+
+4. something about slant 
+
 
  
  
@@ -69,7 +88,7 @@ For this project, the required electrical materials can be found in the Sparkfun
 
 **Code**
 
-# Design Discussion
+
 
 # Testing 
 
