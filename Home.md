@@ -40,7 +40,7 @@ The physical design of this project includes an angled track, two cars, and stri
 
 3. After every piece of cardboard was cut and painted, we glued the pieces together together to assemble. After plugging the hot glue gun in for about two minutes, it was warm enough to add glue to our pieces. First, we glued the three walls of the lanes of the track to the base of the track. Next, we glued the trapezoidal pieces to each side of the back, bottom of the track to incorporate the slant. Next, we glued together the four small pieces that made the box to support the motors and attached that to the back of the track. Finally, we glued the track to the last piece of cardboard to stabilize it. 
 
-4. talk about cars (haven't finished but dont wan tto forget) 
+4. The final step of the physical design of our game was attaching the cars to a piece of string that pulled the cars based on the speed of the motor. We glued about 5 ft of fishing line to the bottom of each car with a hot glue gun. We wrapped the side of the string that was not attached to the car around the wheel until there was no slack. The wheel was attached to the motor, so it turned with the motor and wound up the string, pulling the car across the track. 
 
 ![image](https://github.com/user-attachments/assets/82993d22-85fb-4f27-b399-600b6727c3ce)
 
@@ -62,9 +62,9 @@ Throughout the process of constructing the physical design for our project, many
 
 3. Next, we decided to paint our track green to replicate Keeneland green; we thought Keeneland would be a good theme for our game since it involves racing and is well known in Lexington. 
 
-4. something about slant 
+4. Next, we decided to incorporate a slant in our design to prevent the cars from rolling towards the finish line. This ensured that the only variable controlling the cars' speed was the speed of the motor. 
 
-
+5. We also chose to use Hot Wheels as our cars because they are light weight and were easily pulled by the motor. 
  
  
 
@@ -92,6 +92,11 @@ For this project, the required electrical materials can be found in the Sparkfun
 
 # Testing 
 
+To ensure that our project was successful, we tested our physical design, circuit, and code many times throughout the design process. 
+
+To test our physical design, we ensured that it maintained stability for cars of various different weights. This involved tweaking the slanted cardboard pieces so the design was stable. 
+
+We also tested that all parts worked together smoothly by running the game multiple times. 
 
 # Test Results
 
