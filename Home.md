@@ -4,7 +4,7 @@ Group members: Elizabeth Frericks, Leah Moylan, Makenna Hull
 Date: April 30th, 2025
 
 # Summary 
-Our BAE305 project 
+For our BAE305 final project, we designed a typing game. For this game, the player will be racing against a computer, which races at a set motor speed every race. The code for our game prompts the user to press the start button, which is a push button on an Arduino uno. Once this button is pressed, a red, yellow, a green light sequence runs, signaling the start of the game. The user then continues to follow the directions on the screen, typing the given sentence into the serial monitor. Once the player hits enter, the words per minute (WPM) and accuracy of the users typing will be displayed. Using your typing accuracy and WPM, the motor connected to your car will be given a motor speed. The goal of the game is to type quick enough and accurate enough to beat the computer in the race. 
 
 # Project Design
 
