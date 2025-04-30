@@ -87,8 +87,13 @@ For this project, the required electrical materials can be found in the Sparkfun
 * Two computers able to run Arduino IDE
 
 **Code**
+Our system contains two different codes: one for controlling the red, yellow and green LED start lights. The other pertains to the typing game itself, showing the instructions to the user, calculating the motor speed, running the motors, and showing the user their WPM and accuracy. 
+
+The following is the code for the LED start lights:
 
 
+
+The following is the code for the game:
 
 # Testing 
 
