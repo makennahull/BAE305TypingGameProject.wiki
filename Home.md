@@ -46,8 +46,6 @@ The physical design of this project includes an angled track, two cars, and stri
 
 _Figure 1: Back View of the Track (circuit end)_
 
-(will add more pictures of track with exact measurements next week) 
-
 ![image](https://github.com/user-attachments/assets/5f2be81d-7264-443c-9511-728770d4a0e5)
 
 _Figure 2: Side view of the track_
@@ -108,6 +106,16 @@ This circuit was built the same as the circuit in Lab 6. Schematic and actual bu
 </p>
 <p align="center">
   <em>Figure 6. DC motor circuit build</em>
+</p>
+
+**Connecting the Pieces**
+One Sparkfun wheel was connected to each DC motor. The motors were connected with velcro to the stand on the carboard game device as shown in the below picture. Fishing line was tied to each wheel, wound around the wheel, and the loose end was hot glue to the bottom of each car. This created a pulley system where the spinning of the motors would cause the fishing line to wrap around the wheels and pull the cars closer to the finish line. This is shown below.
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/circuit and motors.jpg">
+</p>
+<p align="center">
+  <em>Figure 7. Game Device with Motors Attached</em>
 </p>
 
 
