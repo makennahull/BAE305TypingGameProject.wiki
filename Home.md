@@ -355,7 +355,7 @@ To test that the player's car moved faster at faster typing speeds and higher ac
 
 **Tested WPM and Motor Speed**
 
-|Height (in)|Success/Fail|Reason|
+|WPM|Motor Speed|Win/Loss against Computer|
 |------|-------|---------|
 |0|Fail|No slant, so the cars rolled to the finish  and were not solely pulled by the motor|
 |4|Fail|Slant was too high making cars too heavy|
@@ -364,7 +364,7 @@ To test that the player's car moved faster at faster typing speeds and higher ac
 
 **Tested Accuracy and Motor Speed**
 
-|Height (in)|Success/Fail|Reason|
+|Accuracy|Motor Speed|Winn/Loss against Computer|
 |------|-------|---------|
 |0|Fail|No slant, so the cars rolled to the finish  and were not solely pulled by the motor|
 |4|Fail|Slant was too high making cars too heavy|
