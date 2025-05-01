@@ -97,10 +97,10 @@ Materials
 This circuit was built the same as the circuit in Lab 6. Schematic shown below (taken from Lab 6 manual).
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/">
+<img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/Screenshot 2025-04-30 212722.png">
 </p>
 <p align="center">
-  <em>Figure . DC motor circuit schematic</em>
+  <em>Figure 5. DC motor circuit schematic</em>
 </p>
 
 
