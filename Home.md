@@ -72,7 +72,9 @@ Throughout the process of constructing the physical design for our project, many
 
 **Materials**
 
-For this project, the required electrical materials can be found in the Sparkfun inventor's kit The electrical components needed for this project are: 
+For this project, the required electrical materials can be found in the Sparkfun inventor's kit. There are two circuits to build: one for the red, yellow, green start lights, and one to control the DC motors.
+
+ 
 
 * One Red LED
 * One Yellow LED
@@ -83,8 +85,11 @@ For this project, the required electrical materials can be found in the Sparkfun
 * One Arduino Uno with breadboard
 * One RedBoard with breadboard
 * One Motor Driver
-* Approximately __ Wires
+* Jumper Wires
 * Two computers able to run Arduino IDE
+
+
+
 
 **Code**
 
