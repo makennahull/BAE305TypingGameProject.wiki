@@ -344,4 +344,10 @@ To test that the player's car moved faster at faster typing speeds and higher ac
 
 # Test Results
 
+**Tested Physical Design Slant Heights**
+
+|Height (in)|Success/Fail|Reason|
+|------|-------|---------|
+|4|Fail|Slant was too high, making cars too heavy|
+
 # Test Results Discussion
