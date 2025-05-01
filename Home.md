@@ -66,6 +66,7 @@ Materials
 * Computer able to run Arduino IDE
 
 Design Description:
+This circuit was built using the materials from the EGR102 circuit kits. The push button controls all three LEDs. 
 
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/LEDcircuit.jpg">
