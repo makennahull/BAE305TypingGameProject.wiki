@@ -348,6 +348,10 @@ To test that the player's car moved faster at faster typing speeds and higher ac
 
 |Height (in)|Success/Fail|Reason|
 |------|-------|---------|
-|4|Fail|Slant was too high, making cars too heavy|
+|0|Fail|No slant, so the cars rolled to the finish  and were not solely pulled by the motor|
+|4|Fail|Slant was too high making cars too heavy|
+|3.5|Fail|Slant was too high making cars too heavy|
+|3|Success|This height was just right for the motors to pull the cars|
+
 
 # Test Results Discussion
