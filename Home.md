@@ -284,7 +284,7 @@ int countWords(String str) {
 }
 
 ```
-
+In the above code, make sure to set PWMA, PWMB, AI1, AI2, BI1, and BI2 to the pins that match your circuit if they are not the same pins that we used.
 
 ## Design Decision Discussion
 
@@ -303,16 +303,23 @@ Throughout the process of constructing the physical design for our project, many
  
  
 ###Circuits
+
 **LED Circuit**
 
+
 **DC Motor Circuit**
+We chose to use the two DC motor circuit from Lab 6 because two motors would allow our game to have one human player and one computer controlled player. This would allow the human user to play against a consistent speed each time.
+
 
 
 ### Code
+
 **LED Code**
 
 
-**DC Motor Code**
+
+**DC Motor/Typing Game Code**
+We chose to make the typing game self-contained within Arduino IDE for ease of use and reducing applications involved. We did this by designing the code so that WPM and accuracy were calculated from user input into the serial monitor. This calculated WPM and accuracy was then converted into a motor speed. One DC motor would then be assigned this speed, while the other DC motor was set to a constant speed so that the user would be playing against a consistent opponent each time. The code did not trigger the motors to run until the user completed the sentence they were prompted to type and pressed enter. The serial monitor then displayed the user's WPM, accuracy, and motor speed, and the computer set motor speed so the user could determine how well they did compared to the computer. 
 
 
 
