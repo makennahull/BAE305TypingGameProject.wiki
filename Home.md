@@ -357,10 +357,10 @@ To test that the player's car moved faster at faster typing speeds and higher ac
 
 |WPM|Motor Speed|Win/Loss against Computer|
 |------|-------|---------|
-|20|Fail|Loss|
-|40|Fail|Slant was too high making cars too heavy|
-|60|Fail|Slant was too high making cars too heavy|
-|80|Success|This height was just right for the motors to pull the cars|
+|20|111|Loss|
+|40|147|Tie|
+|60|183|Win|
+|80|219|Win|
 
 **Tested Accuracy and Motor Speed**
 
