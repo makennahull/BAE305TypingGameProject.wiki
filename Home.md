@@ -67,6 +67,13 @@ Materials
 
 Design Description:
 
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/LEDcircuit.jpg">
+</p>
+<p align="center">
+  <em>Figure 3. LED Circuit Build</em>
+</p>
+
 
 **DC Motor Circuit**
 
@@ -79,19 +86,18 @@ Materials
 
 Design Description:
 This circuit was built the same as the circuit in Lab 6. Schematic and actual build shown below.
-
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/Screenshot 2025-04-30 212722.png">
 </p>
 <p align="center">
-  <em>Figure 5. DC motor circuit schematic (taken from Lab 6 manual)</em>
+  <em>Figure 4. DC motor circuit schematic (taken from Lab 6 manual)</em>
 </p>
 
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/circuit close up.jpg">
 </p>
 <p align="center">
-  <em>Figure 6. DC motor circuit build</em>
+  <em>Figure 5. DC motor circuit build</em>
 </p>
 
 **Connecting the Pieces**
@@ -102,7 +108,7 @@ One Sparkfun wheel was connected to each DC motor. The motors were connected wit
 <img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/circuit and motors.jpg">
 </p>
 <p align="center">
-  <em>Figure 7. Game Device with Motors Attached</em>
+  <em>Figure 6. Game Device with Motors Attached</em>
 </p>
 
 
