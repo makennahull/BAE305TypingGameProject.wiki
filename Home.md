@@ -83,6 +83,8 @@ Materials
 * One Arduino Uno with breadboard
 * Computer able to run Arduino IDE
 
+
+
 **DC Motor Circuit**
 
 Materials
@@ -91,6 +93,8 @@ Materials
 * One Motor Driver
 * Jumper Wires
 * Computer able to run Arduino IDE
+
+This circuit was built the same as the circuit in Lab 
 
 
 
