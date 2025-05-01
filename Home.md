@@ -72,10 +72,10 @@ Throughout the process of constructing the physical design for our project, many
 
 **Materials**
 
-For this project, the required electrical materials can be found in the Sparkfun inventor's kit. There are two circuits to build: one for the red, yellow, green start lights, and one to control the DC motors.
+For this project, the required electrical materials can be found in the Sparkfun inventor's kit. There are two circuits to build: one for the red, yellow, green start LEDs, and one to control the DC motors.
 
- 
-
+***LED Circuit***
+Materials
 * One Red LED
 * One Yellow LED
 * One Green LED
