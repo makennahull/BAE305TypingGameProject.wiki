@@ -109,7 +109,8 @@ This circuit was built the same as the circuit in Lab 6. Schematic and actual bu
 </p>
 
 **Connecting the Pieces**
-One Sparkfun wheel was connected to each DC motor. The motors were connected with velcro to the stand on the carboard game device as shown in the below picture. Fishing line was tied to each wheel, wound around the wheel, and the loose end was hot glue to the bottom of each car. This created a pulley system where the spinning of the motors would cause the fishing line to wrap around the wheels and pull the cars closer to the finish line. This is shown below.
+
+One Sparkfun wheel was connected to each DC motor. The motors were connected with velcro to the stand on the carboard game device as shown in the below picture. Fishing line was tied to each wheel, wound around the wheel, and the loose end was hot glue to the bottom of each car. Carboard circles with a diameter of about 1/2" greater than the Sparkfun wheels were glued to each side of each wheel (4 cardboard circles in total) so that the fishing line did not slip off the sides. This created a pulley system where the spinning of the motors would cause the fishing line to wrap around the wheels and pull the cars closer to the finish line. This is shown below.
 
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/circuit and motors.jpg">
