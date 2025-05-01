@@ -74,19 +74,25 @@ Throughout the process of constructing the physical design for our project, many
 
 For this project, the required electrical materials can be found in the Sparkfun inventor's kit. There are two circuits to build: one for the red, yellow, green start LEDs, and one to control the DC motors.
 
-***LED Circuit***
+1. LED Circuit
+
 Materials
 * One Red LED
 * One Yellow LED
 * One Green LED
 * Three 330 ohm resistors
 * One Push Button
-* Two DC Motors
 * One Arduino Uno with breadboard
+* Computer able to run Arduino IDE
+
+2. DC Motor Circuit
+
+Materials
+* Two DC Motors
 * One RedBoard with breadboard
 * One Motor Driver
 * Jumper Wires
-* Two computers able to run Arduino IDE
+* Computer able to run Arduino IDE
 
 
 
