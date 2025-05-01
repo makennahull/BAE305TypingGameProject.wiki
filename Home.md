@@ -286,8 +286,9 @@ int countWords(String str) {
 ```
 
 
-## Physical Design Discussion
+## Design Decision Discussion
 
+### Track
 Throughout the process of constructing the physical design for our project, many design decisions were made. Below, there is a step by step discussion of the decision making process when designing each part of the physical design, 
 
 1. First, we needed to decide what material to use to build the track. Cardboard was chosen because it is sturdy and easy to cut into various shapes. 
@@ -301,7 +302,17 @@ Throughout the process of constructing the physical design for our project, many
 5. We also chose to use Hot Wheels as our cars because they are light weight and were easily pulled by the motor. 
  
  
+###Circuits
+**LED Circuit**
 
+**DC Motor Circuit**
+
+
+### Code
+**LED Code**
+
+
+**DC Motor Code**
 
 
 
