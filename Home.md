@@ -312,7 +312,7 @@ Throughout the process of constructing the physical design for our project, many
 ### Circuits
 
 **LED Circuit**
-
+We chose to use the LEDs from the EGR102 circuit kit, since red, yellow, and green LEDs can be found in the kit. We chose to use only one start button, as we wanted the red, yellow, then green light sequence to happen all at once. 
 
 **DC Motor Circuit**
 
@@ -323,8 +323,7 @@ We chose to use the two DC motor circuit from Lab 6 because two motors would all
 ### Code
 
 **LED Code**
-
-
+This code is run separately from the DC motor/typing game code. After initializing the pins used, the code runs once the push button is hit. First, the red LED turns on for a designated period of time. Then, there is a pause before the yellow LED lights up. Finally, the green LED turns on, before turning off as well. 
 
 **DC Motor/Typing Game Code**
 
