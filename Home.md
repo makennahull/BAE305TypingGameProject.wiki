@@ -8,7 +8,7 @@ For our BAE305 final project, we designed a typing game. For this game, the play
 
 # Project Design
 
-## Physical Design
+## Track Design
 
 The physical design of this project includes an angled track, two cars, and strings connecting the cars to the motors in the circuit. The following materials were used in the construction of the physical design: 
 
@@ -50,22 +50,6 @@ _Figure 1: Back View of the Track (circuit end)_
 
 _Figure 2: Side view of the track_
 
-## Physical Design Discussion
-
-Throughout the process of constructing the physical design for our project, many design decisions were made. Below, there is a step by step discussion of the decision making process when designing each part of the physical design, 
-
-1. First, we needed to decide what material to use to build the track. Cardboard was chosen because it is sturdy and easy to cut into various shapes. 
-
-2. Next, we decided to make our track have two lanes because we wanted one car to represent the speed of the person playing the typing game, and we wanted one other car to be set at a constant speed to be the "competitor" for the player. 
-
-3. Next, we decided to paint our track green to replicate Keeneland green; we thought Keeneland would be a good theme for our game since it involves racing and is well known in Lexington. 
-
-4. Next, we decided to incorporate a slant in our design to prevent the cars from rolling towards the finish line. This ensured that the only variable controlling the cars' speed was the speed of the motor. 
-
-5. We also chose to use Hot Wheels as our cars because they are light weight and were easily pulled by the motor. 
- 
- 
-
 ## Circuit Design
 
 For this project, the required electrical materials can be found in the Sparkfun inventor's kit. There are two circuits to build: one for the red, yellow, green start LEDs, and one to control the DC motors.
@@ -81,6 +65,7 @@ Materials
 * One Arduino Uno with breadboard
 * Computer able to run Arduino IDE
 
+Design Description:
 
 
 **DC Motor Circuit**
@@ -92,6 +77,7 @@ Materials
 * Jumper Wires
 * Computer able to run Arduino IDE
 
+Design Description:
 This circuit was built the same as the circuit in Lab 6. Schematic and actual build shown below.
 
 <p align="center">
@@ -298,6 +284,24 @@ int countWords(String str) {
 }
 
 ```
+
+
+## Physical Design Discussion
+
+Throughout the process of constructing the physical design for our project, many design decisions were made. Below, there is a step by step discussion of the decision making process when designing each part of the physical design, 
+
+1. First, we needed to decide what material to use to build the track. Cardboard was chosen because it is sturdy and easy to cut into various shapes. 
+
+2. Next, we decided to make our track have two lanes because we wanted one car to represent the speed of the person playing the typing game, and we wanted one other car to be set at a constant speed to be the "competitor" for the player. 
+
+3. Next, we decided to paint our track green to replicate Keeneland green; we thought Keeneland would be a good theme for our game since it involves racing and is well known in Lexington. 
+
+4. Next, we decided to incorporate a slant in our design to prevent the cars from rolling towards the finish line. This ensured that the only variable controlling the cars' speed was the speed of the motor. 
+
+5. We also chose to use Hot Wheels as our cars because they are light weight and were easily pulled by the motor. 
+ 
+ 
+
 
 
 
