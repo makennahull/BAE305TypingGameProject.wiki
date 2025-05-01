@@ -94,13 +94,20 @@ Materials
 * Jumper Wires
 * Computer able to run Arduino IDE
 
-This circuit was built the same as the circuit in Lab 6. Schematic shown below (taken from Lab 6 manual).
+This circuit was built the same as the circuit in Lab 6. Schematic and actual build shown below.
 
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/Screenshot 2025-04-30 212722.png">
 </p>
 <p align="center">
-  <em>Figure 5. DC motor circuit schematic</em>
+  <em>Figure 5. DC motor circuit schematic (taken from Lab 6 manual)</em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305TypingGameProject/blob/main/circuit close up.jpg">
+</p>
+<p align="center">
+  <em>Figure 6. DC motor circuit build</em>
 </p>
 
 
